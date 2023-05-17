@@ -1,4 +1,4 @@
-While they share the same name as `comps` in the base game, comps for your replace lists work differently. A comp for your replacement must implement the `Replace_Stuff_Compatibility.Comps.IReplacementComp` interface, defining a `PreAction` and `PostAction` method. `PreAction` will occur when the New Thing has been built, but **before** the Old Thing has been destroyed. This is useful for transfering items or settings between the two Things. `PostAction` will occur **after** the Old Thing has been destroyed. Here's an example:
+While they share the same name as `comps` in the base game, comps for your replace lists work differently. A comp for your replacement list must implement the `Replace_Stuff_Compatibility.Comps.IReplacementComp` interface, defining a `PreAction` and `PostAction` method. `PreAction` will occur when the New Thing has been built, but **before** the Old Thing has been destroyed. This is useful for transfering items or settings between the two Things. `PostAction` will occur **after** the Old Thing has been destroyed. Here's an example:
 
 ```cs
 namespace Replace_Stuff_Compatibility.Comps;
@@ -44,4 +44,4 @@ In order to define that a list uses this comp, we declare the Class Name in a li
 
 Note that we are declaring the Class Name as a string value as opposed to using the traditional `<li Class="YourCompHere">` syntax from the main game. Comps can be useful for reducing the fuss of replacing items that require some configuration, such as Armour Racks that are assigned to Colonists or Heaters/Coolers that have assigned temperatures.
 
-The main restriction behind comps is that **items in Categories cannot have comps attached to them**. 
+The main restriction behind comps is that **Category lists cannot have comps attached to them**. 
