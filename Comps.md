@@ -43,3 +43,5 @@ In order to define that a list uses this comp, we declare the Class Name in a li
 ```
 
 Note that we are declaring the Class Name as a string value as opposed to using the traditional `<li Class="YourCompHere">` syntax from the main game. Comps can be useful for reducing the fuss of replacing items that require some configuration, such as Armour Racks that are assigned to Colonists or Heaters/Coolers that have assigned temperatures.
+
+The main restriction behind comps is that **items in Categories cannot have comps attached to them**. 
