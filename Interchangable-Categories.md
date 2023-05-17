@@ -3,7 +3,7 @@ Interchangable Items can be assigned to Item Categories. This allows creating a 
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems MayRequire="Ludeon.RimWorld.Royalty">
-    <defName>Royalty</defName>
+    <defName>ReplacementMod_Royalty</defName>
     <replaceLists>
       <li>
         <category>Lights</category>
@@ -20,7 +20,7 @@ Interchangable Items can be assigned to Item Categories. This allows creating a 
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems MayRequire="Ludeon.RimWorld.Ideology">
-    <defName>Ideology</defName>
+    <defName>ReplacementMod_Ideology</defName>
     <replaceLists>
       <li>
         <category>Lights</category>
@@ -39,7 +39,7 @@ In this example, we have two different `.xml` files defining a list of Interchan
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems MayRequire="vanillaexpanded.vfespacer">
-    <defName>VanillaExpandedSpacer</defName>
+    <defName>ReplacementMod_VanillaExpandedSpacer</defName>
     <replaceLists>
       <li>
         <category>Lights</category>
