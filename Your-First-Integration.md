@@ -1,0 +1,60 @@
+If you're wondering how to get started, this page should show you how to create your first Replace Stuff Integration. This page assumes that you already know the basics of creating a mod and focusses specifically on the XML of creating your first Replace Stuff integration. 
+
+Let's say that you've created a Torch and a Lamp as part of your mod, and you'd like players to be able to use them to replace each other. Your XML so far might look something like this:
+
+```xml
+<Defs>
+	<ThingDef ParentName="BuildingBase">
+		<defName>MyCoolTorch</defName>
+		<label>A Very Cool Torch</label>
+		<description>This Very Cool Torch that I've created.</description>
+		<category>Building</category>
+	</ThingDef>
+	
+	<ThingDef ParentName="BuildingBase">
+		<defName>MyCoolLamp</defName>
+		<label>A Very Cool Lamp</label>
+		<description>This Very Cool Lamp that I've created.</description>
+		<category>Building</category>
+	</ThingDef>
+</Defs>
+```
+
+If you want them replacable, you'd just need to define a new Def called `Replace_Stuff_Compatibility.InterchangableItems` with the following structure:
+
+```xml
+<Defs>
+	<Replace_Stuff_Compatibility.InterchangableItems>
+		<defName>MyCoolLights</defName>
+		<replaceLists>
+			<li>
+				<items>
+					<li>MyCoolTorch</li>
+					<li>MyCoolLamp</li>
+				</items>
+			</li>
+		</replaceLists>
+	</Replace_Stuff_Compatibility.InterchangableItems>
+</Defs>
+```
+
+Doing this will allow players to replace those two items with each other. Further explanation of the rules for interchangable items are explained [here](https://github.com/Garethp/replace-stuff-compatibility/wiki/Interchangable-Items). However, this definition would only allow your two lights to replace each other. If you wanted them to be interchangable with the Vanilla lights, or lights from other mods who integrate into Replace Stuff, you just need to add `<category>Lights</category>` to your XML, as such:
+
+```xml
+<Defs>
+	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="lwm.deepstorage">
+		<defName>MyCoolLights</defName>
+		<replaceLists>
+			<li>
+				<category>Lights</category>
+				<items>
+					<li>MyCoolTorch</li>
+					<li>MyCoolLamp</li>
+				</items>
+			</li>
+		</replaceLists>
+	</Replace_Stuff_Compatibility.InterchangableItems>
+</Defs>
+```
+
+If you want to understand more about how Categories work, give the page on [Interchangable Categories](https://github.com/Garethp/replace-stuff-compatibility/wiki/Interchangable-Categories) a read
