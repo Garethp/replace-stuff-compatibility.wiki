@@ -1,8 +1,8 @@
-Interchangable Items are items that you want to be able to replace with one another. For example, Braziers and Darklight Braziers are considered "Interchangable" since we can replace the Brazier with the Darklight Brazier and vice-versa. If you create a list of interchangeable items, any one of those items can replace and be replaced by another item in that list.
+Interchangeable Items are items that you want to be able to replace with one another. For example, Braziers and Darklight Braziers are considered "Interchangeable" since we can replace the Brazier with the Darklight Brazier and vice-versa. If you create a list of interchangeable items, any one of those items can replace and be replaced by another item in that list.
 
 ```xml
 <Defs>
-  <Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangeableItems>
     <defName>ReplacementMod_TVs</defName>
     <replaceLists>
       <li>
@@ -13,7 +13,7 @@ Interchangable Items are items that you want to be able to replace with one anot
         </items>
       </li>
     </replaceLists>
-  </Replace_Stuff_Compatibility.InterchangableItems>
+  </Replace_Stuff_Compatibility.InterchangeableItems>
 </Defs>
 ```
 
@@ -21,7 +21,7 @@ In this example, any of Tube Television, Flatscreen Television or Megascreen tel
 
 ```xml
 <Defs>
-  <Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangeableItems>
     <defName>ReplacementMod_TVs</defName>
     <replaceLists>
       <li>
@@ -38,7 +38,7 @@ In this example, any of Tube Television, Flatscreen Television or Megascreen tel
         </items>
       </li>
     </replaceLists>
-  </Replace_Stuff_Compatibility.InterchangableItems>
+  </Replace_Stuff_Compatibility.InterchangeableItems>
 </Defs>
 ```
 
