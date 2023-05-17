@@ -1,4 +1,4 @@
-If you're wondering how to get started, this page should show you how to create your first Replace Stuff Integration. This page assumes that you already know the basics of creating a mod and focusses specifically on the XML of creating your first Replace Stuff integration. 
+If you're wondering how to get started, this page should show you how to create your first Replace Stuff Integration. This page assumes that you already know the basics of creating a mod and focuses specifically on the XML of creating your first Replace Stuff integration. 
 
 Let's say that you've created a Torch and a Lamp as part of your mod, and you'd like players to be able to use them to replace each other. Your XML so far might look something like this:
 
@@ -59,7 +59,7 @@ Doing this will allow players to replace those two items with each other. Furthe
 
 If you want to understand more about how Categories work, give the page on [Interchangeable Categories](https://github.com/Garethp/replace-stuff-compatibility/wiki/Interchangeable-Categories) a read.
 
-Your mod is unlikely just to contain two or three items and probably instead contains several different items that you want to put into several different replacement lists for. In this instance you can either add another list to `replacementLists` like so: 
+Your mod is unlikely just to contain two or three items and probably instead contains several different items that you want to put into several different replacement lists. In this instance, you can either add another list to `replacementLists` like so: 
 
 ```xml
 <Defs>
@@ -85,7 +85,7 @@ Your mod is unlikely just to contain two or three items and probably instead con
 </Defs>
 ```
 
-Or you could create two separate definitons for them as such:
+Or you could create two separate definitions for them as such:
 
 
 ```xml
