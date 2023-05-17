@@ -4,19 +4,19 @@ Let's say that you've created a Torch and a Lamp as part of your mod, and you'd 
 
 ```xml
 <Defs>
-	<ThingDef ParentName="BuildingBase">
-		<defName>MyCoolTorch</defName>
-		<label>A Very Cool Torch</label>
-		<description>This Very Cool Torch that I've created.</description>
-		<category>Building</category>
-	</ThingDef>
-	
-	<ThingDef ParentName="BuildingBase">
-		<defName>MyCoolLamp</defName>
-		<label>A Very Cool Lamp</label>
-		<description>This Very Cool Lamp that I've created.</description>
-		<category>Building</category>
-	</ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>MyCoolTorch</defName>
+    <label>A Very Cool Torch</label>
+    <description>This Very Cool Torch that I've created.</description>
+    <category>Building</category>
+  </ThingDef>
+  
+  <ThingDef ParentName="BuildingBase">
+    <defName>MyCoolLamp</defName>
+    <label>A Very Cool Lamp</label>
+    <description>This Very Cool Lamp that I've created.</description>
+    <category>Building</category>
+  </ThingDef>
 </Defs>
 ```
 
@@ -24,17 +24,17 @@ If you want them replacable, you'd just need to define a new Def called `Replace
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems>
-		<defName>MyCoolLights</defName>
-		<replaceLists>
-			<li>
-				<items>
-					<li>MyCoolTorch</li>
-					<li>MyCoolLamp</li>
-				</items>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems>
+    <defName>MyCoolLights</defName>
+    <replaceLists>
+      <li>
+        <items>
+          <li>MyCoolTorch</li>
+          <li>MyCoolLamp</li>
+        </items>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
@@ -42,18 +42,18 @@ Doing this will allow players to replace those two items with each other. Furthe
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="lwm.deepstorage">
-		<defName>MyCoolLights</defName>
-		<replaceLists>
-			<li>
-				<category>Lights</category>
-				<items>
-					<li>MyCoolTorch</li>
-					<li>MyCoolLamp</li>
-				</items>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems MayRequire="lwm.deepstorage">
+    <defName>MyCoolLights</defName>
+    <replaceLists>
+      <li>
+        <category>Lights</category>
+        <items>
+          <li>MyCoolTorch</li>
+          <li>MyCoolLamp</li>
+        </items>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
