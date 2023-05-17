@@ -117,4 +117,4 @@ Or you could create two separate definitons for them as such:
 </Defs>
 ```
 
-They both end up with the same result, two separate replacement lists being created, so whichever format you choose to go for is entirely up to preferance.
+They both end up with the same result, two separate replacement lists being created, so whichever format you choose to go for is entirely up to preference.
