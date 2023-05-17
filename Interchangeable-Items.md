@@ -17,7 +17,7 @@ Interchangeable Items are items that you want to be able to replace with one ano
 </Defs>
 ```
 
-In this example, any of Tube Television, Flatscreen Television or Megascreen television can replace each other without problem. However, having the same item on two separate lists does not make all items in both lists interchangeable. For example: 
+In this example, any of Tube Television, Flatscreen Television, or Megascreen television can replace each other without a problem. However, having the same item on two separate lists does not make all items in both lists interchangeable. For example: 
 
 ```xml
 <Defs>
