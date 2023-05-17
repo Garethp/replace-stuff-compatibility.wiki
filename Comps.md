@@ -5,16 +5,16 @@ namespace Replace_Stuff_Compatibility.Comps;
 
 public class CopyStorageSettingsComp: IReplacementComp
 {
-	public void PreAction(Thing newThing, Thing oldThing)
-	{
-		if (newThing is not Building_Storage newStorage || oldThing is not Building_Storage oldStorage) return;
-		
-		newStorage.settings.CopyFrom(oldStorage.settings);
-	}
+  public void PreAction(Thing newThing, Thing oldThing)
+  {
+    if (newThing is not Building_Storage newStorage || oldThing is not Building_Storage oldStorage) return;
+    
+    newStorage.settings.CopyFrom(oldStorage.settings);
+  }
 
-	public void PostAction(Thing newThing, Thing oldThing)
-	{
-	}
+  public void PostAction(Thing newThing, Thing oldThing)
+  {
+  }
 }
 ```
 
@@ -24,21 +24,21 @@ In order to define that a list uses this comp, we declare the Class Name in a li
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="lwm.deepstorage">
-		<defName>DeepStorage</defName>
-		<replaceLists>
-			<li>
-				<items>
-					<li>Shelf</li>
-					<li>LWM_BigShelf</li>
-					<li>LWM_VeryBigShelf</li>
-				</items>
-				<comps>
-					<li>Replace_Stuff_Compatibility.Comps.CopyStorageSettingsComp</li>
-				</comps>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems MayRequire="lwm.deepstorage">
+    <defName>DeepStorage</defName>
+    <replaceLists>
+      <li>
+        <items>
+          <li>Shelf</li>
+          <li>LWM_BigShelf</li>
+          <li>LWM_VeryBigShelf</li>
+        </items>
+        <comps>
+          <li>Replace_Stuff_Compatibility.Comps.CopyStorageSettingsComp</li>
+        </comps>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
