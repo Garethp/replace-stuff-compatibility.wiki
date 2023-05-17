@@ -5,5 +5,5 @@
 3. [[Interchangeable Items| Interchangable Items]]
 4. [[Item Categories| Interchangable Categories]]
    - [[Workbenches| Workbenches]]
-   - [[Walls| Walls]
+   - [[Walls| Walls]]
 5. [[Comps| Comps]]
