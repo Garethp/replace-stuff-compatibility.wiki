@@ -2,4 +2,6 @@ Welcome to the the Wiki for Replace Stuff - Mod Compatibility. The purpose of th
 
 If you just want to get started with a quick Hello World, I'd recommend checking out [`Your First Integration`](https://github.com/Garethp/replace-stuff-compatibility/wiki/Your-First-Integration). If you're looking to make your items replaceable with base-game items or to integrate with other mods you might be interested in [Item Categories](https://github.com/Garethp/replace-stuff-compatibility/wiki/Interchangeable-Categories). If your items have further functionality/customization that should be preserved when replaced, you might want to take a look at [Workbenches](https://github.com/Garethp/replace-stuff-compatibility/wiki/Workbenches) and [Comps](https://github.com/Garethp/replace-stuff-compatibility/wiki/Comps).
 
-If you have further questions, feel free to post an Issue on this Github Project and I'll try to answer
+If you're looking into adding an integration into your mod and are curious what you can do to make sure that there are no errors if the player doesn't have Replace Stuff Mod Compatibility installed, [Conditional Loading](https://github.com/Garethp/replace-stuff-compatibility/wiki/Conditional-Loading) has examples of how to use `MayRequire=""` and `Class=""` to make sure that Rimworld only loads classes that are available to it.
+
+If you have further questions, feel free to post an Issue on this Github Project and I'll try to answer.
