@@ -1,4 +1,4 @@
-While they share the same name as `comps` in the base game, comps for your replace lists work differently. A comp for your replacement list must implement the `Replace_Stuff_Compatibility.Comps.IReplacementComp` interface, defining a `PreAction` and `PostAction` method. `PreAction` will occur when the New Thing has been built, but **before** the Old Thing has been destroyed. This is useful for transfering items or settings between the two Things. `PostAction` will occur **after** the Old Thing has been destroyed. Here's an example:
+While they share the same name as `comps` in the base game, comps for your replace lists work differently. A comp for your replacement list must implement the `Replace_Stuff_Compatibility.Comps.IReplacementComp` interface, defining a `PreAction` and `PostAction` method. `PreAction` will occur when the New Thing has been built, but **before** the Old Thing has been destroyed. This is useful for transferring items or settings between the two Things. `PostAction` will occur **after** the Old Thing has been destroyed. Here's an example:
 
 ```cs
 namespace Replace_Stuff_Compatibility.Comps;
