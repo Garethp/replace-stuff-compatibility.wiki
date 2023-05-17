@@ -1,4 +1,4 @@
-Interchangeable Items can be assigned to Item Categories. This allows creating a connected list between two or more different mods. By defining your item in a "Category" it allows other mod authors to make their items interchangeable with yours, or allows you to make your items interchangeable with a category someone else has defined. For example:
+Interchangeable Items can be assigned to Item Categories. This allows the creation of a connected list between two or more different mods. Defining your item in a "Category" allows other mod authors to make their items interchangeable with yours, or allows you to make your items interchangeable with a category someone else has defined. For example:
 
 ```xml
 <Defs>
