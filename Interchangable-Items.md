@@ -4,15 +4,15 @@ Interchangable Items are items that you want to be able to replace with one anot
 <Defs>
 	<Replace_Stuff_Compatibility.InterchangableItems>
 		<defName>Work</defName>
-		<ReplaceLists>
+		<replaceLists>
 			<li>
-				<Items>
+				<items>
 					<li>TubeTelevision</li>
 					<li>FlatscreenTelevision</li>
 					<li>MegascreenTelevision</li>
-				</Items>
+				</items>
 			</li>
-		</ReplaceLists>
+		</replaceLists>
 	</Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
@@ -23,21 +23,21 @@ In this example, any of Tube Television, Flatscreen Television or Megascreen tel
 <Defs>
 	<Replace_Stuff_Compatibility.InterchangableItems>
 		<defName>Work</defName>
-		<ReplaceLists>
+		<replaceLists>
 			<li>
-				<Items>
+				<items>
 					<li>TubeTelevision</li>
 					<li>FlatscreenTelevision</li>
 					<li>MegascreenTelevision</li>
-				</Items>
+				</items>
 			</li>
 			<li>
-				<Items>
+				<items>
 					<li>TubeTelevision</li>
 					<li>Column</li>
-				</Items>
+				</items>
 			</li>
-		</ReplaceLists>
+		</replaceLists>
 	</Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
