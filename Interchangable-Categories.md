@@ -4,15 +4,15 @@ Interchangable Items can be assigned to Item Categories. This allows creating a 
 <Defs>
 	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="Ludeon.RimWorld.Royalty">
 		<defName>Royalty</defName>
-		<ReplaceLists>
+		<replaceLists>
 			<li>
-				<Category>Lights</Category>
-				<Items>
+				<category>Lights</category>
+				<items>
 					<li>Brazier</li>
 					<li>DarklightBrazier</li>
-				</Items>
+				</items>
 			</li>
-		</ReplaceLists>
+		</replaceLists>
 	</Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
@@ -21,15 +21,15 @@ Interchangable Items can be assigned to Item Categories. This allows creating a 
 <Defs>
 	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="Ludeon.RimWorld.Ideology">
 		<defName>Ideology</defName>
-		<ReplaceLists>
+		<replaceLists>
 			<li>
-				<Category>Lights</Category>
-				<Items>
+				<category>Lights</category>
+				<items>
 					<li>Darktorch</li>
 					<li>DarktorchFungus</li>
-				</Items>
+				</items>
 			</li>
-		</ReplaceLists>
+		</replaceLists>
 	</Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
@@ -40,15 +40,15 @@ In this example, we have two different `.xml` files defining a list of Interchan
 <Defs>
 	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="vanillaexpanded.vfespacer">
 		<defName>VanillaExpandedSpacer</defName>
-		<ReplaceLists>
+		<replaceLists>
 			<li>
-				<Category>Lights</Category>
-				<Items>
+				<category>Lights</category>
+				<items>
 					<li>Light_SpacerLamp</li>
 					<li>Spacer_OutdoorLamp</li>
-				</Items>
+				</items>
 			</li>
-		</ReplaceLists>
+		</replaceLists>
 	</Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
