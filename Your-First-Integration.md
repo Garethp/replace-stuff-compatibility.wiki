@@ -42,7 +42,7 @@ Doing this will allow players to replace those two items with each other. Furthe
 
 ```xml
 <Defs>
-  <Replace_Stuff_Compatibility.InterchangeableItems MayRequire="lwm.deepstorage">
+  <Replace_Stuff_Compatibility.InterchangeableItems>
     <defName>ReplacementMod_MyCoolLights</defName>
     <replaceLists>
       <li>
@@ -63,7 +63,7 @@ Your mod is unlikely just to contain two or three items and probably instead con
 
 ```xml
 <Defs>
-  <Replace_Stuff_Compatibility.InterchangeableItems MayRequire="lwm.deepstorage">
+  <Replace_Stuff_Compatibility.InterchangeableItems>
     <defName>ReplacementMod_MyCoolLights</defName>
     <replaceLists>
       <li>
