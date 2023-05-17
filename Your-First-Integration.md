@@ -20,11 +20,11 @@ Let's say that you've created a Torch and a Lamp as part of your mod, and you'd 
 </Defs>
 ```
 
-If you want them replacable, you'd just need to define a new Def called `Replace_Stuff_Compatibility.InterchangableItems` with the following structure:
+If you want them replaceable, you'd just need to define a new Def called `Replace_Stuff_Compatibility.InterchangeableItems` with the following structure:
 
 ```xml
 <Defs>
-  <Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangeableItems>
     <defName>ReplacementMod_MyCoolLights</defName>
     <replaceLists>
       <li>
@@ -34,15 +34,15 @@ If you want them replacable, you'd just need to define a new Def called `Replace
         </items>
       </li>
     </replaceLists>
-  </Replace_Stuff_Compatibility.InterchangableItems>
+  </Replace_Stuff_Compatibility.InterchangeableItems>
 </Defs>
 ```
 
-Doing this will allow players to replace those two items with each other. Further explanation of the rules for interchangable items are explained [here](https://github.com/Garethp/replace-stuff-compatibility/wiki/Interchangable-Items). However, this definition would only allow your two lights to replace each other. If you wanted them to be interchangable with the Vanilla lights, or lights from other mods who integrate into Replace Stuff, you just need to add `<category>Lights</category>` to your XML, as such:
+Doing this will allow players to replace those two items with each other. Further explanation of the rules for interchangeable items are explained [here](https://github.com/Garethp/replace-stuff-compatibility/wiki/Interchangeable-Items). However, this definition would only allow your two lights to replace each other. If you wanted them to be interchangeable with the Vanilla lights, or lights from other mods who integrate into Replace Stuff, you just need to add `<category>Lights</category>` to your XML, as such:
 
 ```xml
 <Defs>
-  <Replace_Stuff_Compatibility.InterchangableItems MayRequire="lwm.deepstorage">
+  <Replace_Stuff_Compatibility.InterchangeableItems MayRequire="lwm.deepstorage">
     <defName>ReplacementMod_MyCoolLights</defName>
     <replaceLists>
       <li>
@@ -53,8 +53,8 @@ Doing this will allow players to replace those two items with each other. Furthe
         </items>
       </li>
     </replaceLists>
-  </Replace_Stuff_Compatibility.InterchangableItems>
+  </Replace_Stuff_Compatibility.InterchangeableItems>
 </Defs>
 ```
 
-If you want to understand more about how Categories work, give the page on [Interchangable Categories](https://github.com/Garethp/replace-stuff-compatibility/wiki/Interchangable-Categories) a read
+If you want to understand more about how Categories work, give the page on [Interchangeable Categories](https://github.com/Garethp/replace-stuff-compatibility/wiki/Interchangeable-Categories) a read
