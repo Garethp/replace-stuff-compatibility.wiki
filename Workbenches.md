@@ -17,4 +17,4 @@ Many Interchangeable Lists may be lists of Workbenches. For example, Fueled Stov
 </Defs>
 ```
 
-Here, we're defining that `HandTailoringBench` and `ElectricTailoringBench` are interchangeable. When a player has bills queued up in their Hand Tailoring Bench and replace it with the Electric Tailoring Bench, those bills get transfered over.
+Here, we're defining that `HandTailoringBench` and `ElectricTailoringBench` are interchangeable. When a player has bills queued up in their Hand Tailoring Bench and replaces it with the Electric Tailoring Bench, those bills get transferred over.
