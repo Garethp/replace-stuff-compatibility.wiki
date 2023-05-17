@@ -3,7 +3,7 @@ Many Interchangable Lists may be lists of Workbenches. For example, Fueled Stove
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems>
-    <defName>Vanilla</defName>
+    <defName>ReplacementMod_Vanilla</defName>
     <replaceLists>
       <li>
         <isWorkbench>true</isWorkbench>
