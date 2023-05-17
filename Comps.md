@@ -25,7 +25,7 @@ In order to define that a list uses this comp, we declare the Class Name in a li
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems MayRequire="lwm.deepstorage">
-    <defName>DeepStorage</defName>
+    <defName>ReplacementMod_DeepStorage</defName>
     <replaceLists>
       <li>
         <items>
