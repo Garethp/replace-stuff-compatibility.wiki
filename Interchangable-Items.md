@@ -3,7 +3,7 @@ Interchangable Items are items that you want to be able to replace with one anot
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems>
-    <defName>Work</defName>
+    <defName>ReplacementMod_TVs</defName>
     <replaceLists>
       <li>
         <items>
@@ -22,7 +22,7 @@ In this example, any of Tube Television, Flatscreen Television or Megascreen tel
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems>
-    <defName>Work</defName>
+    <defName>ReplacementMod_TVs</defName>
     <replaceLists>
       <li>
         <items>
