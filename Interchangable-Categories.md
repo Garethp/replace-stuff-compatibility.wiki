@@ -75,5 +75,3 @@ The list of categories is not limited to what's already defined. Putting in a ca
  * Stoves
  * TailoringBenches
  * Fabricators
-
-Items in a Category cannot define `comps`
