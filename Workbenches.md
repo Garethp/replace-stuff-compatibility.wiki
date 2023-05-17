@@ -2,18 +2,18 @@ Many Interchangable Lists may be lists of Workbenches. For example, Fueled Stove
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems>
-		<defName>Vanilla</defName>
-		<replaceLists>
-			<li>
-				<isWorkbench>true</isWorkbench>
-				<items>
-					<li>HandTailoringBench</li>
-					<li>ElectricTailoringBench</li>
-				</items>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems>
+    <defName>Vanilla</defName>
+    <replaceLists>
+      <li>
+        <isWorkbench>true</isWorkbench>
+        <items>
+          <li>HandTailoringBench</li>
+          <li>ElectricTailoringBench</li>
+        </items>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
