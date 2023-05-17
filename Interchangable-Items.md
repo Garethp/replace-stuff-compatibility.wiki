@@ -2,18 +2,18 @@ Interchangable Items are items that you want to be able to replace with one anot
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems>
-		<defName>Work</defName>
-		<replaceLists>
-			<li>
-				<items>
-					<li>TubeTelevision</li>
-					<li>FlatscreenTelevision</li>
-					<li>MegascreenTelevision</li>
-				</items>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems>
+    <defName>Work</defName>
+    <replaceLists>
+      <li>
+        <items>
+          <li>TubeTelevision</li>
+          <li>FlatscreenTelevision</li>
+          <li>MegascreenTelevision</li>
+        </items>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
@@ -21,24 +21,24 @@ In this example, any of Tube Television, Flatscreen Television or Megascreen tel
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems>
-		<defName>Work</defName>
-		<replaceLists>
-			<li>
-				<items>
-					<li>TubeTelevision</li>
-					<li>FlatscreenTelevision</li>
-					<li>MegascreenTelevision</li>
-				</items>
-			</li>
-			<li>
-				<items>
-					<li>TubeTelevision</li>
-					<li>Column</li>
-				</items>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems>
+    <defName>Work</defName>
+    <replaceLists>
+      <li>
+        <items>
+          <li>TubeTelevision</li>
+          <li>FlatscreenTelevision</li>
+          <li>MegascreenTelevision</li>
+        </items>
+      </li>
+      <li>
+        <items>
+          <li>TubeTelevision</li>
+          <li>Column</li>
+        </items>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
