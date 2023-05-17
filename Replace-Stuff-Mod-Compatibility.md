@@ -1,1 +1,0 @@
-Welcome to the Replace Stuff Mod Compatibility wiki!

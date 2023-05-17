@@ -1,0 +1,45 @@
+Interchangable Items are items that you want to be able to replace with one another. For example, Braziers and Darklight Braziers are considered "Interchangable" since we can replace the Brazier with the Darklight Brazier and vice-versa. If you create a list of interchangeable items, any one of those items can replace and be replaced by another item in that list.
+
+```xml
+<Defs>
+	<Replace_Stuff_Compatibility.InterchangableItems>
+		<defName>Work</defName>
+		<ReplaceLists>
+			<li>
+				<Items>
+					<li>TubeTelevision</li>
+					<li>FlatscreenTelevision</li>
+					<li>MegascreenTelevision</li>
+				</Items>
+			</li>
+		</ReplaceLists>
+	</Replace_Stuff_Compatibility.InterchangableItems>
+</Defs>
+```
+
+In this example, any of Tube Television, Flatscreen Television or Megascreen television can replace each other without problem. However, having the same item on two separate lists does not make all items in both lists interchangeable. For example: 
+
+```xml
+<Defs>
+	<Replace_Stuff_Compatibility.InterchangableItems>
+		<defName>Work</defName>
+		<ReplaceLists>
+			<li>
+				<Items>
+					<li>TubeTelevision</li>
+					<li>FlatscreenTelevision</li>
+					<li>MegascreenTelevision</li>
+				</Items>
+			</li>
+			<li>
+				<Items>
+					<li>TubeTelevision</li>
+					<li>Column</li>
+				</Items>
+			</li>
+		</ReplaceLists>
+	</Replace_Stuff_Compatibility.InterchangableItems>
+</Defs>
+```
+
+While this Def would allow `TubeTelevision` to be replaced by `FlatscreenTelevision`, `MegascreenTelevision` **or** `Column`, `Column` would not be able to replace `FlatscreenTelevision` or `MegascreenTelevision`
