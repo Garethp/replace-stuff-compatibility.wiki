@@ -3,7 +3,7 @@ Walls are a special category of items in Replace Stuff. All Walls can replace al
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems MayRequire="kentington.saveourship2">
-    <defName>SaveOurShip2</defName>
+    <defName>ReplacementMod_SaveOurShip2</defName>
     <replaceLists>
       <li>
         <isWall>true</IsWall>
