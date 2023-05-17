@@ -2,35 +2,35 @@ Interchangable Items can be assigned to Item Categories. This allows creating a 
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="Ludeon.RimWorld.Royalty">
-		<defName>Royalty</defName>
-		<replaceLists>
-			<li>
-				<category>Lights</category>
-				<items>
-					<li>Brazier</li>
-					<li>DarklightBrazier</li>
-				</items>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>Royalty</defName>
+    <replaceLists>
+      <li>
+        <category>Lights</category>
+        <items>
+          <li>Brazier</li>
+          <li>DarklightBrazier</li>
+        </items>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="Ludeon.RimWorld.Ideology">
-		<defName>Ideology</defName>
-		<replaceLists>
-			<li>
-				<category>Lights</category>
-				<items>
-					<li>Darktorch</li>
-					<li>DarktorchFungus</li>
-				</items>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>Ideology</defName>
+    <replaceLists>
+      <li>
+        <category>Lights</category>
+        <items>
+          <li>Darktorch</li>
+          <li>DarktorchFungus</li>
+        </items>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
@@ -38,18 +38,18 @@ In this example, we have two different `.xml` files defining a list of Interchan
 
 ```xml
 <Defs>
-	<Replace_Stuff_Compatibility.InterchangableItems MayRequire="vanillaexpanded.vfespacer">
-		<defName>VanillaExpandedSpacer</defName>
-		<replaceLists>
-			<li>
-				<category>Lights</category>
-				<items>
-					<li>Light_SpacerLamp</li>
-					<li>Spacer_OutdoorLamp</li>
-				</items>
-			</li>
-		</replaceLists>
-	</Replace_Stuff_Compatibility.InterchangableItems>
+  <Replace_Stuff_Compatibility.InterchangableItems MayRequire="vanillaexpanded.vfespacer">
+    <defName>VanillaExpandedSpacer</defName>
+    <replaceLists>
+      <li>
+        <category>Lights</category>
+        <items>
+          <li>Light_SpacerLamp</li>
+          <li>Spacer_OutdoorLamp</li>
+        </items>
+      </li>
+    </replaceLists>
+  </Replace_Stuff_Compatibility.InterchangableItems>
 </Defs>
 ```
 
