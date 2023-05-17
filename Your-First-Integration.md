@@ -25,7 +25,7 @@ If you want them replacable, you'd just need to define a new Def called `Replace
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems>
-    <defName>MyCoolLights</defName>
+    <defName>ReplacementMod_MyCoolLights</defName>
     <replaceLists>
       <li>
         <items>
@@ -43,7 +43,7 @@ Doing this will allow players to replace those two items with each other. Furthe
 ```xml
 <Defs>
   <Replace_Stuff_Compatibility.InterchangableItems MayRequire="lwm.deepstorage">
-    <defName>MyCoolLights</defName>
+    <defName>ReplacementMod_MyCoolLights</defName>
     <replaceLists>
       <li>
         <category>Lights</category>
